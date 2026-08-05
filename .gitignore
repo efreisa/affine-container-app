@@ -1,0 +1,16 @@
+.terraform
+.terraform/
+.vscode/
+terraform.tfvars
+*.tfvars
+*.tfvars.json
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.backup
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
